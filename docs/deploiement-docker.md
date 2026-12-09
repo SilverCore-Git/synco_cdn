@@ -37,7 +37,7 @@ secret ou une clé existants.
 |----------|----------|
 | `CDN_DATA_DIR` | Le `FM_DATA_DIR` de synco_api (chemin absolu sur l'hôte) |
 | `CDN_UID`, `CDN_GID` | Propriétaire de ce répertoire (`ls -nd $CDN_DATA_DIR`) : le CDN y crée, l'API y lit, déplace et supprime |
-| `CDN_CORS_ALLOWED_ORIGINS` | Origines de synco_app (web, Tauri, Capacitor), tableau TOML |
+| `CDN_CORS_ALLOWED_ORIGINS` | Origines de synco_app (web, Tauri, Capacitor iOS `capacitor://localhost` et Android `https://localhost`), tableau TOML |
 | `CDN_API_INTERNAL_URL` | Écouteur des rappels de synco_api vu du conteneur. Par défaut `http://host.docker.internal:9002`, c'est-à-dire `CDN_CALLBACK_LISTEN=172.17.0.1:9002` côté API (adresse de `docker0`) |
 | `CDN_DATA_MOUNT_OPTIONS` | `rw`, ou `z` sur un hôte SELinux (Fedora, RHEL, Rocky) ; `init.sh` le détecte |
 
