@@ -47,7 +47,8 @@ allowed_origins = [
   "https://ORIGINE_WEB_DE_SYNCO_APP",
   "tauri://localhost",
   "http://tauri.localhost",
-  "capacitor://localhost",
+  "capacitor://localhost",   # Capacitor iOS
+  "https://localhost",       # Capacitor Android (androidScheme par défaut)
 ]
 
 [downloads]
